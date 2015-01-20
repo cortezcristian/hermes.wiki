@@ -27,7 +27,13 @@ Services are basically abstract operations users can do while using the platform
 * Chat: mark multiple chats as read: they can mark multiple notifications as read. By submitting notifications separated by commas in a CSV way: `msgid1,msgid2,msgid3`
 * Chat: get pending chats: gets a resume of pending to read chats.
 * Personal: search: they can search personal by entering `keywords`, `office` and/or `sector` as filters.
-* Memos: send memo: 
+* Memos: send memo: they can send long text memos as `memobody` and they also need to specify the `usersTo` by giving as their ids separated by commas in a CSV way: `usrid1,usrid2,usrid3`
+* Memos: count unread memos: they get a resume info about pending to read memos.
+* Memos: mark memo as read: when opening the memo we automatically fire a call to this service that will receive as parameter the `idMemo` and mark it as read in MemosHistory.
+* Session: set last activity: will store the last activity of a particular user everytime it does a transaction.
+* Session: save minimized windows: every time users open a window we do save the minimized tag in the db in order to restore them plater
+* Session: remove minimized windows: every time a user close a chat we do remove the minimized tag in the db.
+* Session: get minimized windows: everytime user logs in, we do restore their last opened chats before closing session.
 
 ### Administrators
 Administrators are commonly managers or IT employees that run multiple tasks in the platform.
@@ -45,6 +51,8 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 * Chat: it may have temporal separators
 * Panel: it may have soft scroll bars
 
-Nice to have
+### Nice to have
 
-HMAC auth
+- HMAC auth
+- Chrome Plugin
+- Android app
