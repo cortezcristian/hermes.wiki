@@ -18,6 +18,20 @@ They are commonly employees, they are capable to do the following:
 * Logout: Erase session data, and leave the program fresh for another emplloyee to login in the same terminal.
 
 
+### Services
+
+
+### Administrators
+Administrators are commonly managers or IT employees that run multiple tasks in the platform.
+
+* Login: They can login as administrators acessing to `/admin`
+* Panel: They can administer Sectors, Offices, Users (personal), Administrators CRUD's
+* Panel: Users: They can force users to reset their passwords. When selected, next time user tries to access the site, they'll be consulted to choose a new password.
+* Panel: Users: Managers can consult personal chat history, selecting an employee and choosing conversations with whom they want to review.
+* Panel: Users: Managers can access to a graph that show employee interactions on a network (new).
+* Panel: Offices: They can create a map of the office and place the people in their real positions, they will be able also to add printers and another important assets of the facility (new) 
+* Logout: Erase session data
+
 Nice to have
 
 HMAC auth
