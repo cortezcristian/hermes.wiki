@@ -19,7 +19,15 @@ They are commonly employees, they are capable to do the following:
 
 
 ### Services
+Services are basically abstract operations users can do while using the platform.
 
+* Chat: send chat: they can send chat messages by passing the `msg` and the `userTo` parameters. We do check they are not sending messages to themselves before saving the interaction in the chat history.
+* Chat: read msg: anytime a message shows visible in the selected chat session, we do send a request indicating the chat was readed, for doing so we receive the message id and mark it as readed in the chat history.
+* Chat: ask chat history: users can consult the chat history with a particular person by sending the `userId` of the person and the `period` they want to consult it can be `all`, `yearly`, `monthly`, `weekly`, `daily`.
+* Chat: mark multiple chats as read: they can mark multiple notifications as read. By submitting notifications separated by commas in a CSV way: `msgid1,msgid2,msgid3`
+* Chat: get pending chats: gets a resume of pending to read chats.
+* Personal: search: they can search personal by entering `keywords`, `office` and/or `sector` as filters.
+* Memos: send memo: 
 
 ### Administrators
 Administrators are commonly managers or IT employees that run multiple tasks in the platform.
@@ -31,6 +39,11 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 * Panel: Users: Managers can access to a graph that show employee interactions on a network (new).
 * Panel: Offices: They can create a map of the office and place the people in their real positions, they will be able also to add printers and another important assets of the facility (new) 
 * Logout: Erase session data
+
+### User Experience (UX)
+
+* Chat: it may have temporal separators
+* Panel: it may have soft scroll bars
 
 Nice to have
 
