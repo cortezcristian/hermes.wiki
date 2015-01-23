@@ -53,9 +53,9 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 
 ### Other possible funtionalities
 
-* Users can read a message from "birthday's calendar". This issue heps Human's resources staff avoing to remember to send an bored email.
+* Users can read a message from "birthday's calendar". This issue heps Human's resources staff avoing to remember to send a bored email.
 * Users can read other types messages like "*The Company* announce a big prize for the best employed", "*The Company* add Piero Blunda to the staff. Wellcome Piero!" or "Company's news at week 43".
-* Users can answer questions related at Organisation climate, or 
+* Users can answer questions related at Organisation climate, or some test to know the user's knowleadge level.
 * Users can set the vacational period that their prefer.
 
 ### Nice to have
