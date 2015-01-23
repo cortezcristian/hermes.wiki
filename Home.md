@@ -53,6 +53,13 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 
 ### Nice to have
 
+### Other possible funtionalities
+
+* Users can read a message from "birthday's calendar". This issue heps Human's resources staff avoing to remember to send an bored email.
+* Users can read other types messages like "*The Company* announce a big prize for the best employed", "*The Company* add Piero Blunda to the staff. Wellcome Piero!" or "Company's news at week 43".
+* Users can answer questions related at Organisation climate, or 
+* Users can set the vacational period that their prefer.
+
 - HMAC auth
 - Chrome Plugin
 - Android app
