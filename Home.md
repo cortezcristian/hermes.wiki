@@ -23,7 +23,7 @@ Services are basically abstract operations users can do while using the platform
 
 * Chat: send chat: they can send chat messages by passing the `msg` and the `userTo` parameters. We do check they are not sending messages to themselves before saving the interaction in the chat history.
 * Chat: read msg: anytime a message shows visible in the selected chat session, we do send a request indicating the chat was readed, for doing so we receive the message id and mark it as readed in the chat history.
-* Chat: ask chat history: users can consult the chat history with a particular person by sending the `userId` of the person and the `period` they want to consult it can be `all`, `yearly`, `monthly`, `weekly`, `daily`.
+* Chat: ask chat history: users can consult the chat history with a particular person by sending the `userId` of the person and the `period` they want to consult it can be `all`, `yearly`, `monthly`, `weekly`, `daily` (we are giving them options to reload what they see). They can also send the `msgid` we look for its date and bring the new ones. If the conversation is new by default we try to bring last 24hs.
 * Chat: mark multiple chats as read: they can mark multiple notifications as read. By submitting notifications separated by commas in a CSV way: `msgid1,msgid2,msgid3`
 * Chat: get pending chats: gets a resume of pending to read chats.
 * Personal: search: they can search personal by entering `keywords`, `office` and/or `sector` as filters.
