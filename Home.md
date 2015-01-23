@@ -34,6 +34,7 @@ Services are basically abstract operations users can do while using the platform
 * Session: save minimized windows: every time users open a window we do save the minimized tag in the db in order to restore them plater
 * Session: remove minimized windows: every time a user close a chat we do remove the minimized tag in the db.
 * Session: get minimized windows: everytime user logs in, we do restore their last opened chats before closing session.
+* ChatRoom: there will be a chat room system. Conversations will be consider private when the chat consists in only 2 users, otherwise they'll be considered groupal. 
 
 ### Administrators
 Administrators are commonly managers or IT employees that run multiple tasks in the platform.
