@@ -61,6 +61,7 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 
 ### Nice to have
 
-- HMAC auth
+- HMAC or RC4 auth
 - Chrome Plugin
 - Android app
+- Performance Tests
