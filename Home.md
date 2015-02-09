@@ -71,11 +71,13 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 
 * [Why shouldn't I embed large arrays in my documents?](http://askasya.com/post/largeembeddedarrays)
 * [Don’t worry about embedding large arrays in your MongoDB documents](http://www.tokutek.com/2014/02/dont-worry-about-embedding-large-arrays-in-your-mongodb-documents/)
+* [How many bytes in a JavaScript string?](http://stackoverflow.com/questions/2219526/how-many-bytes-in-a-javascript-string)
 
 The limit of the BSON document is 16MB, according to that:
 
 ```javascript
-// http://stackoverflow.com/questions/2219526/how-many-bytes-in-a-javascript-string
+// See How many bytes in a JavaScript string?
+// http://stackoverflow.com/a/2858850/467034
 var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length; 
 // Sample ObjectId("54d90db7e8f3fedc3a79feb9") => 24bytes
 
