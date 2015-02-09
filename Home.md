@@ -83,5 +83,5 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 
 // 16MB = 16777216 bytes
 // 16777216 bytes / 24 bytes per message = 699050.6~ messages
-
+// Means 1 chatroom (between 2 users) can have an avg of 1915 messages per day
 ```
