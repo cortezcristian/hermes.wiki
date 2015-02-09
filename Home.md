@@ -76,7 +76,8 @@ The limit of the BSON document is 16MB, according to that:
 
 ```javascript
 // http://stackoverflow.com/questions/2219526/how-many-bytes-in-a-javascript-string
-var byteAmount = unescape(encodeURIComponent(yourString)).length; // => 24bytes
+var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length; 
+// Sample ObjectId("54d90db7e8f3fedc3a79feb9") => 24bytes
 
 // 16MB = 16777216 bytes
 // 16777216 bytes / 24 bytes per message = 699050.6~ messages
