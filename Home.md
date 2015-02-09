@@ -65,3 +65,19 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 - Chrome Plugin
 - Android app
 - Performance Tests
+
+
+### ChatRoom Performance
+
+- [Why shouldn't I embed large arrays in my documents?](http://askasya.com/post/largeembeddedarrays)
+- [Don’t worry about embedding large arrays in your MongoDB documents](http://www.tokutek.com/2014/02/dont-worry-about-embedding-large-arrays-in-your-mongodb-documents/)
+
+The limit of the BSON document is 16MB, according to that:
+
+´´´javascript
+// http://stackoverflow.com/questions/2219526/how-many-bytes-in-a-javascript-string
+var byteAmount = unescape(encodeURIComponent(yourString)).length; // => 24bytes
+
+// 16MB = 16777216 bytes
+// 16777216 bytes / 24 bytes per message = 699050.6~ messages
+´´´
