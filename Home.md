@@ -58,6 +58,7 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 * Users can read other types messages like "*The Company* announce a big prize for the best employed", "*The Company* add New Employee to the staff. Wellcome New Employee!" or "Company's news at week 43".
 * Users can answer questions related at Organisation climate, or some test to know the user's knowleadge level.
 * Users can set the vacational period that their prefer.
+* Change address, log working hours, study days, payroll, organize events (like after offices), birthday presents, warn when someone brings cake/crossants/food/etc.
 
 ### Nice to have
 
