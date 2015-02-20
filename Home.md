@@ -86,3 +86,10 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 // 16777216 bytes / 24 bytes per message = 699050.6~ messages
 // Means 1 chatroom (between 2 users) can have an avg of 1915 messages per day
 ```
+
+### Office Map
+- [HTML 5 Game Engine](http://html5gameengine.com/)
+- [AdminGrid](http://impactjs.com/files/teaser/pong-tutorial.jpg)
+- [Crafty IsoMetrics](http://craftyjs.com/demos/isometric/)
+- [Crafty Tutorials](http://craftyjs.com/demos/tutorial/)
+- [Crafty Sprite Example](http://craftyjs.com/demos/tutorial/sprite.png)
