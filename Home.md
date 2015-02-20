@@ -93,3 +93,4 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 - [Crafty IsoMetrics](http://craftyjs.com/demos/isometric/)
 - [Crafty Tutorials](http://craftyjs.com/demos/tutorial/)
 - [Crafty Sprite Example](http://craftyjs.com/demos/tutorial/sprite.png)
+- [GameDev Story Gameplay Video](https://www.youtube.com/watch?v=DsMMnnOp7RU)
