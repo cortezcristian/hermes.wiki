@@ -89,8 +89,9 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 
 ### Office Map
 - [HTML 5 Game Engine](http://html5gameengine.com/)
-- [AdminGrid](http://impactjs.com/files/teaser/pong-tutorial.jpg)
+- [AdminGrid](http://impactjs.com/files/teaser/pong-tutorial.jpg) Admin drag-n-drop grid
 - [Crafty IsoMetrics](http://craftyjs.com/demos/isometric/)
 - [Crafty Tutorials](http://craftyjs.com/demos/tutorial/)
 - [Crafty Sprite Example](http://craftyjs.com/demos/tutorial/sprite.png)
 - [GameDev Story Gameplay Video](https://www.youtube.com/watch?v=DsMMnnOp7RU)
+- [Face Your Manga](http://www.faceyourmanga.com/editmangatar.php) User edit avatar
