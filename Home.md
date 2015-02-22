@@ -87,6 +87,12 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 // Means 1 chatroom (between 2 users) can have an avg of 1915 messages per day
 ```
 
+### Schedulled Jobs
+- Jobs to check users connection, and disconnect them
+- Automatic backups yearly, etc
+- [node-schedule](https://github.com/mattpat/node-schedule)
+- [node-cron](https://github.com/ncb000gt/node-cron)
+
 ### Office Map
 - [HTML 5 Game Engine](http://html5gameengine.com/)
 - [AdminGrid](http://impactjs.com/files/teaser/pong-tutorial.jpg) Admin drag-n-drop grid
