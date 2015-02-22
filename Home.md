@@ -43,7 +43,7 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 * Panel: They can administer Sectors, Offices, Users (personal), Administrators CRUD's
 * Panel: Users: They can force users to reset their passwords. When selected, next time user tries to access the site, they'll be consulted to choose a new password.
 * Panel: Users: Managers can consult personal chat history, selecting an employee and choosing conversations with whom they want to review.
-* Panel: Users: Upload photos [file uploads](http://howtonode.org/really-simple-file-uploads) [multer](https://github.com/expressjs/multer)
+* Panel: Users: Upload photos [file uploads](http://howtonode.org/really-simple-file-uploads) / [multer](https://github.com/expressjs/multer) / [express 4.0](http://stackoverflow.com/questions/23114374/file-uploading-with-express-4-0-req-files-undefined)
 * Panel: Users: Managers can access to a graph that show employee interactions on a network (new).
 * Panel: Offices: They can create a map of the office and place the people in their real positions, they will be able also to add printers and another important assets of the facility (new) 
 * Logout: Erase session data
