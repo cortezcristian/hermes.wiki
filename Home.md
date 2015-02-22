@@ -14,7 +14,7 @@ They are commonly employees, they are capable to do the following:
 * Panel: Config: They'll be able to change their own password.
 * Panel: Memos: They'll be able to edit and send memos also read the memos' Inbox. This kind of communicatino will be public for all company if necessary. When editing a memo they can select multiple people.
 * Panel: Memos: They can search memos in their inbox, mark them as read, list sent memos, delete them, etc.
-* Panel: Switch Off: Employees needs to be respectful and use the tool in a responsible way, or they can be switch off by the adminitrator.
+* Panel: Switch Off: Employees needs to be respectful and use the tool in a responsible way, or they can be switch off by the administrator.
 * Logout: Erase session data, and leave the program fresh for another emplloyee to login in the same terminal.
 
 
@@ -43,6 +43,7 @@ Administrators are commonly managers or IT employees that run multiple tasks in 
 * Panel: They can administer Sectors, Offices, Users (personal), Administrators CRUD's
 * Panel: Users: They can force users to reset their passwords. When selected, next time user tries to access the site, they'll be consulted to choose a new password.
 * Panel: Users: Managers can consult personal chat history, selecting an employee and choosing conversations with whom they want to review.
+* Panel: Users: Upload photos [file uploads](http://howtonode.org/really-simple-file-uploads)
 * Panel: Users: Managers can access to a graph that show employee interactions on a network (new).
 * Panel: Offices: They can create a map of the office and place the people in their real positions, they will be able also to add printers and another important assets of the facility (new) 
 * Logout: Erase session data
