@@ -102,3 +102,9 @@ var byteAmount = unescape(encodeURIComponent("54d90db7e8f3fedc3a79feb9")).length
 - [Crafty Sprite Example](http://craftyjs.com/demos/tutorial/sprite.png)
 - [GameDev Story Gameplay Video](https://www.youtube.com/watch?v=DsMMnnOp7RU)
 - [Face Your Manga](http://www.faceyourmanga.com/editmangatar.php) User edit avatar
+
+### FE Assets
+- [Slide](http://ascott1.github.io/bigSlide.js/)
+- [Sidebar Navigation](http://jquery-plugins.net/tag/sidebar-navigation)
+- [Bootstrap template admin](http://marketblog.envato.com/es/recursos/25-plantillas-bootstrap-para-tu-panel-de-administrador-gratuitas-y-premium/)
+- [Inch](http://inch-ci.org/help/config_file_json)
